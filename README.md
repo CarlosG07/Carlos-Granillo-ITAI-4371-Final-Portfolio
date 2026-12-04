@@ -92,31 +92,6 @@ The course work covers the following technologies and technical concepts:
 * PLC Safety Validation
 * Simulation Verification and Testing
 
-Repository Structure
-
-Carlos-Granillo-ITAI-4371-Final-Portfolio/
-│
-├── README.md
-│
-├── Assignments/
-│   ├── Week-08-Digital-Twin/
-│   └── Digital-Twin-Verification/
-│
-├── Labs/
-│   ├── Lab-02-Build-and-Render/
-│   ├── Lab-03-Capstone-Asset-Pipeline/
-│   └── Additional-Labs/
-│
-├── Capstone-Project/
-│   ├── Project-Overview.md
-│   ├── Images/
-│   └── Diagrams/
-│
-├── Images/
-│
-└── Presentation/
-    └── ITAI-4371-Final-Course-Portfolio.pptx
-
 What I Learned
 
 Throughout this semester, I developed a better understanding of how digital twin technology connects physical equipment with virtual environments.
