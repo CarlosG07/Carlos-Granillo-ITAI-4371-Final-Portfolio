@@ -1,17 +1,6 @@
-Carlos Granillo | ITAI 4371 – Final Course Portfolio
+# ITAI 4371 Industrial Digital Twins, 3D Modeling, and Simulation Final Course Portfolio
 
-Industrial Digital Twins, 3D Modeling, and Simulation
-
-Student: Carlos Granillo
-Course: ITAI 4371
-Semester: Fall 2026
-College: Houston Community College
-
-⸻
-
-About This Portfolio
-
-# ITAI 4371 Final Course Portfolio
+About this portfolio 
 
 This repository contains a collection of my assignments, laboratory exercises, projects, and technical work completed throughout the semester.
 
@@ -114,10 +103,6 @@ Working on the industrial water treatment facility project allowed me to connect
 I also learned that developing a reliable digital twin requires more than creating a 3D model. It requires accurate data, proper system communication, safety considerations, and continuous verification.
 
 I plan to continue developing my knowledge of AI, industrial automation, and digital twin technologies as I progress in my technical career.
-
-⸻
-
-Thank you for visiting my ITAI 4371 Final Course Portfolio!
 
 Carlos Granillo
 Houston Community College | Fall 2026
