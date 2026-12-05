@@ -105,4 +105,4 @@ I also learned that developing a reliable digital twin requires more than creati
 I plan to continue developing my knowledge of AI, industrial automation, and digital twin technologies as I progress in my technical career.
 
 Carlos Granillo
-Houston Community College | Fall 2026
+Houston City College | Fall 2026
